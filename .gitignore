@@ -8,12 +8,24 @@
 __pycache__/
 *.pyc
 
-# Archivos de audio
-*.mp3
+# Entorno virtual
+venv/
+.venv/
 
-# Archivos de datos
-noticias.json
+# Artefactos de compilación
+build/
+dist/
+*.egg-info/
+
+# Directorios de salida
 articulos/
-plan_proyecto_noticias.txt
+audio/
+podcasts/
+
+# Documentación y planificación
+GEMINI.md
+linkedin_hooks.txt
+linkedin_post_plan.txt
 plan_proyecto_fase_2.txt
-copias.txt
+plan_proyecto_noticias.txt
+video_script.txt

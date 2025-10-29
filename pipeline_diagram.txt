@@ -1,0 +1,2 @@
+
+[URL del portal] --> [Obtención de URLs] --> [Clasificación con Gemini] --> [Extracción de Contenido] --> [Resumen con Gemini] --> [Conversión a Audio con OpenAI] --> [Archivo MP3]

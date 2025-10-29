@@ -2,7 +2,6 @@ from import_news import get_news_url
 import google.generativeai as genai
 import json
 import re
-import time
 from dotenv import load_dotenv
 import os
 
